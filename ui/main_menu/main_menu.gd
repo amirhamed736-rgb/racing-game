@@ -76,9 +76,9 @@ func _build_ui() -> void:
 	mode_box.add_child(right_arrow)
 	right_arrow.pressed.connect(_on_mode_next)
 
-	# Title: V E L O C I T Y
+	# NEXUS RACING title
 	var title := Label.new()
-	title.text = "V E L O C I T Y"
+	title.text = "N E X U S   R A C I N G"
 	title.add_theme_font_size_override("font_size", 72)
 	title.add_theme_color_override("font_color", TEXT_PRIMARY)
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
