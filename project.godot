@@ -4,7 +4,7 @@
 
 [application]
 
-config/name="Velocity"
+config/name="NEXUS RACING"
 run/main_scene="res://scenes/main.tscn"
 config/features=PackedStringArray("4.4")
 
